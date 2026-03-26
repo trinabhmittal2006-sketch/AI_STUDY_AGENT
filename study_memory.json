@@ -1,0 +1,20 @@
+{
+    "progress": [
+        "agentic AI",
+        "SVM"
+    ],
+    "scores": [
+        {
+            "subject": "AI",
+            "score": 85
+        },
+        {
+            "subject": "ML",
+            "score": 85
+        },
+        {
+            "subject": "ai",
+            "score": 80
+        }
+    ]
+}
